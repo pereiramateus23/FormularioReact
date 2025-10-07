@@ -1,23 +1,23 @@
 //import React from "react";
 
 function PreviewNome() {
-  const [nome, setNome] = React.useState("");
-
+  const [nome, setNome] = React.useState(""); 
+  
   return (
     <div className="alert alert-info text-center">
       <h5>Pré-visualização</h5>
       {nome ? (
         <p>Oba, <strong>{nome}</strong> Seja bem-vindo(a)</p>
       ) : (
-        <p>Digite seu nome no formulário para ver aqui...</p>
+        <p>Digite seu nome no formulário para ver aqui.</p>
       )}
-      <input className="form-control mt-3" type="text" placeholder="Teste de nome" value={nome} onChange={(e) => setNome(e.target.value)}/>
+      <input className="form-control mt-3" type="text" placeholder="Teste de nome" value={nome} onChange={(e) => setNome(e.target.value)}/> 
     </div>
   );
 }  
     const rootPreview = ReactDOM.createRoot(document.getElementById("preview")); 
     rootPreview.render(<PreviewNome />);
-    //
+    
 function App() {
   const [enviado, setEnviado] = React.useState(false);
 
@@ -43,7 +43,7 @@ function App() {
   
   return (
     <>
-      {enviado && (
+      {enviado && ( // só mostra se enviado for true
         <div className="alert alert-success text-center">
           Cadastro realizado com sucesso! <br />
           Os dados foram enviados com sucesso.
